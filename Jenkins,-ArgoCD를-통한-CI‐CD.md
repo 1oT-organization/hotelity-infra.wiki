@@ -28,7 +28,6 @@
 
 # 2. ArgoCD
 - 
-# ArgoCD 요약
 
 ## 주요 특징
 - **GitOps 기반**: 애플리케이션 정의와 환경 구성을 Git 리포지토리에서 관리합니다. Git은 단일 소스의 진실(SSOT, Single Source of Truth)로 사용되어 버전 관리 및 변경 이력을 추적할 수 있습니다.
