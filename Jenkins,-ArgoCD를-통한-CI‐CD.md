@@ -4,14 +4,14 @@
 
 <b>Jenkins Schedule 및 구현</b>
 
-1. Jenkins 설치: Jenkins를 서버에 설치. 이를 통해 공식 웹사이트에서 다운로드 가능한 패키지나 컨테이너 이미지를 사용<br>
-- 필수 플러그인 설치: Git, Maven, Docker, Slack Notification...<br>
+1. Jenkins 설치: Jenkins를 서버에 설치. 이를 통해 공식 웹사이트에서 다운로드 가능한 패키지나 컨테이너 이미지를 사용
+- 필수 플러그인 설치: Git, Maven, Docker, Slack Notification...
  
-2. 소스 코드 관리<br>
-- 저장소 연결: GitHub, Bitbucket 등의 소스 코드 저장소와 Jenkins를 연결. 웹훅(webhook)을 설정하여 소스 코드에 변경이 발생할 때마다 Jenkins가 자동으로 빌드를 트리거.<br>
+2. 소스 코드 관리
+- 저장소 연결: GitHub, Bitbucket 등의 소스 코드 저장소와 Jenkins를 연결. 웹훅(webhook)을 설정하여 소스 코드에 변경이 발생할 때마다 Jenkins가 자동으로 빌드를 트리거.
 
-3. 빌드 트리거<br>
-- 스케줄 설정: Jenkins의 빌드 트리거 기능을 사용하여, 정기적으로 빌드가 실행되도록 스케줄을 설정.<br>
+3. 빌드 트리거
+- 스케줄 설정: Jenkins의 빌드 트리거 기능을 사용하여, 정기적으로 빌드가 실행되도록 스케줄을 설정.
 - 푸시 트리거: 소스 코드가 변경될 때마다 자동으로 빌드가 시작되도록 설정.<br>
 
 4. 빌드 파이프라인 구성<br>
