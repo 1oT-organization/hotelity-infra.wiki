@@ -2,7 +2,7 @@
 
 - Jenkins는 지속적인 통합(Continuous Integration, CI) 및 지속적인 전달(Continuous Delivery, CD)를 가능하게 하는 오픈 소스 자동화 도구. 소프트웨어 개발 및 배포 프로세스를 자동화하여 개발자 및 팀이 효율적으로 작업할 수 있는 환경을 구축하기 위해 적용함.
 
-<b>Jenkins Schedule 및 구현</b>
+## 1.1. Jenkins Schedule 및 구현
 
 1. Jenkins 설치: Jenkins를 서버에 설치. 이를 통해 공식 웹사이트에서 다운로드 가능한 패키지나 컨테이너 이미지를 사용
 - 필수 플러그인 설치: Git, Maven, Docker, Slack Notification...
