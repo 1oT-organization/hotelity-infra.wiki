@@ -1,5 +1,7 @@
 Welcome to the hotelity wiki!
 
+[Java Convention](https://github.com/1oT-organization/hotelity-infra/wiki/Java-Convention)
+
 [데이터베이스 분석 AI 비서: 호텔 관리의 능률 향상을 위하여](https://github.com/1oT-organization/hotelity-infra/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%B6%84%EC%84%9D-AI-%EB%B9%84%EC%84%9C:-%ED%98%B8%ED%85%94-%EA%B4%80%EB%A6%AC%EC%9D%98-%EB%8A%A5%EB%A5%A0-%ED%96%A5%EC%83%81%EC%9D%84-%EC%9C%84%ED%95%98%EC%97%AC)
 
 [Entity에 없는 필드(ex. 부모 테이블에만 있는 필드)로 정렬(Sort.by(orderBy) 사용)할 때](https://github.com/1oT-organization/hotelity-infra/wiki/Entity%EC%97%90-%EC%97%86%EB%8A%94-%ED%95%84%EB%93%9C(ex.-%EB%B6%80%EB%AA%A8-%ED%85%8C%EC%9D%B4%EB%B8%94%EC%97%90%EB%A7%8C-%EC%9E%88%EB%8A%94-%ED%95%84%EB%93%9C)%EB%A1%9C-%EC%A0%95%EB%A0%AC(Sort.by(orderBy)-%EC%82%AC%EC%9A%A9)%ED%95%A0-%EB%95%8C)
