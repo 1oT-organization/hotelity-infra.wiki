@@ -1,13 +1,6 @@
 # 1. Jenkins
 
-- 💡 Jenkins는 지속적인 통합(Continuous Integration, CI) 및 지속적인 전달(Continuous Delivery, CD)를 가능하게 하는 오픈 소스 자동화 도구. 소프트웨어 개발 및 배포 프로세스를 자동화하여 개발자 및 팀이 효율적으로 작업할 수 있는 환경을 구축하기 위해 적용함.
-
-# 2. ArgoCD
-- 💡 
-
-
-## 2. Jenkins를 통한 Pipeline 구축, CI/CD(요약)
-
+- Jenkins는 지속적인 통합(Continuous Integration, CI) 및 지속적인 전달(Continuous Delivery, CD)를 가능하게 하는 오픈 소스 자동화 도구. 소프트웨어 개발 및 배포 프로세스를 자동화하여 개발자 및 팀이 효율적으로 작업할 수 있는 환경을 구축하기 위해 적용함.
 
 <b>Jenkins Schedule 및 구현</b>
 
@@ -31,3 +24,12 @@
 6. 모니터링 및 알림<br>
 - 모니터링 도구 통합: Prometheus, Grafana 등을 사용하여 애플리케이션의 성능을 실시간으로 모니터링.<br>
 - 알림 설정: Slack, 이메일 등을 통해 이슈에 대해서 알림을 받아볼 수 있음.<br>
+
+
+# 2. ArgoCD
+- 
+
+
+
+
+
